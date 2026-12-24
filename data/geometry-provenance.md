@@ -1,0 +1,22 @@
+# Geographic display data and licence
+
+**Boundary reference: © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), October 2026.** These are indicative, third-party OSM-derived provincial geometries, not official legal or historical boundaries. They are used only to display Jadesta, BPS and Kemendesa provincial statistical indicators. No OSM tile images, satellite imagery, or BIG boundary geometries are included.
+
+## Exact source and transformation
+
+- Pinned source repository: [ahsa29/kpu-osm-boundaries-2026, commit c4d208a03a71553a1082f960ebdaa88c1d8e9389](https://github.com/ahsa29/kpu-osm-boundaries-2026/tree/c4d208a03a71553a1082f960ebdaa88c1d8e9389/data/2026-10-10b).
+- [Original MapNational.geojson](https://raw.githubusercontent.com/ahsa29/kpu-osm-boundaries-2026/c4d208a03a71553a1082f960ebdaa88c1d8e9389/data/2026-10-10b/MapNational.geojson), [pinned source data licence](https://github.com/ahsa29/kpu-osm-boundaries-2026/blob/c4d208a03a71553a1082f960ebdaa88c1d8e9389/DATA_LICENSE.md), [Geofabrik Indonesia](https://download.geofabrik.de/asia/indonesia.html). Source publisher records a Geofabrik extract dated 9 October 2026 and release 2026-10-10b.
+- Local source SHA-256: 9dd43439b284186c91a2443c9fb9e5eabb885f75597f1ab83221f43a7ef88de7.
+- Display derivative: indonesia-provinces-osm-reference.geojson, SHA-256 44779d8ecec92710858defb48a197ffd8de412802e37fa4f403e39b866599ec7. Geometry is in WGS84 longitude/latitude (RFC 7946); per-feature GEOS topology-preserving simplification at 0.01 decimal degrees, appropriate only for a small-scale national map. The source's 38 features and all 12,028 component polygons are retained. Every feature remains valid and nonempty. Simplification does not establish seamless interprovince topology and must not be used for area, distance, historical boundary reconstruction or spatial contiguity analysis. It does not change the linked study aggregate values.
+- Display file contains source OSM code and name only. Statistical values are separate. Province-crosswalk.csv maps geometry source names and osm_code to the study's Jadesta province_code using the documented Jakarta and Yogyakarta aliases. All 38 distinct study provinces match. Jakarta is retained for registry statistics and shown as not applicable for village-denominated measures and the policy screen. No geographic boundary used for live visualisation is used to infer individual village locations.
+- Reproduction: download the pinned original MapNational.geojson linked above, then run `python3 data/build_geometry_reference.py /path/to/MapNational.geojson` with Shapely 2.x. Source SHA256 is checked before simplification.
+
+## ODbL terms and attribution
+
+The simplified geometry database is provided under the Open Data Commons Open Database License 1.0 (ODbL). The original upstream data licence is reproduced in OSM-SOURCE-DATA-LICENSE.md. Retain attribution, source link and applicable licence notices when using or redistributing the geometry or a derivative. A publicly used adapted database must be made available under the ODbL's applicable share-alike provisions (or provide the required means to re-create the adapted database); attribution must also remain visible in products made from this data. Consult the [full ODbL 1.0 licence](https://opendatacommons.org/licenses/odbl/1-0/) and [OSM attribution guidance](https://osmfoundation.org/wiki/Licence/Attribution_Guidelines) for detailed obligations. No proprietary map tile product is implied by this dataset.
+
+Downloadable simplified boundary geometry is provided separately from study aggregate numerical tables and independent research scripts. BPS statistics remain subject to [BPS terms of use](https://www.bps.go.id/id/term-of-use) and required source credit. This is not a declaration that independent BPS statistics are ODbL data.
+
+Acknowledgement in an interactive map: “© OpenStreetMap contributors • Indicative province reference, Oct 2026 • ODbL 1.0”. Link the visible credit to https://www.openstreetmap.org/copyright and the geometry source/licence note to this file.
+
+Build/reproduction: build_geometry_reference.py (Shapely 2.x). Original source GeoJSON and official BPS/BIG/OSM crosswalk are project inputs; source URLs above and exact SHA-256 pin the reference. The supplied QA record geometry-qa.json verifies feature counts, retained components, exact joins and geometry validity.

@@ -1,0 +1,39 @@
+osm_code,source_name,province_code
+ID_AC,Aceh,11
+ID_BA,Bali,51
+ID_BT,Banten,36
+ID_BE,Bengkulu,17
+ID_YO,Daerah Istimewa Yogyakarta,34
+ID_JK,Daerah Khusus Jakarta,31
+ID_GO,Gorontalo,75
+ID_JA,Jambi,15
+ID_JB,Jawa Barat,32
+ID_JT,Jawa Tengah,33
+ID_JI,Jawa Timur,35
+ID_KB,Kalimantan Barat,61
+ID_KS,Kalimantan Selatan,63
+ID_KT,Kalimantan Tengah,62
+ID_KI,Kalimantan Timur,64
+ID_KU,Kalimantan Utara,65
+ID_BB,Kepulauan Bangka Belitung,19
+ID_KR,Kepulauan Riau,21
+ID_LA,Lampung,18
+ID_MA,Maluku,81
+ID_MU,Maluku Utara,82
+ID_NB,Nusa Tenggara Barat,52
+ID_NT,Nusa Tenggara Timur,53
+ID_PA,Papua,92
+ID_PB,Papua Barat,91
+ID_PD,Papua Barat Daya,96
+ID_PE,Papua Pegunungan,95
+ID_PS,Papua Selatan,93
+ID_PT,Papua Tengah,94
+ID_RI,Riau,14
+ID_SR,Sulawesi Barat,76
+ID_SN,Sulawesi Selatan,73
+ID_ST,Sulawesi Tengah,72
+ID_SG,Sulawesi Tenggara,74
+ID_SA,Sulawesi Utara,71
+ID_SB,Sumatera Barat,13
+ID_SS,Sumatera Selatan,16
+ID_SU,Sumatera Utara,12

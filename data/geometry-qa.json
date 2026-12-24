@@ -1,0 +1,21 @@
+{
+  "geometry_source_sha256": "9dd43439b284186c91a2443c9fb9e5eabb885f75597f1ab83221f43a7ef88de7",
+  "geometry_derivative_sha256": "44779d8ecec92710858defb48a197ffd8de412802e37fa4f403e39b866599ec7",
+  "geojson_bytes": 1620229,
+  "gzip_bytes_estimate": 513365,
+  "source_features": 38,
+  "derivative_features": 38,
+  "source_polygon_components": 12028,
+  "derivative_polygon_components": 12028,
+  "valid_nonempty_features": 38,
+  "exact_source_name_and_osm_code_joins": 38,
+  "distinct_jadesta_province_code_joins": 38,
+  "reference_crs": "RFC 7946 longitude, latitude WGS84",
+  "simplification": "GEOS topology-preserving per feature; 0.01 decimal degrees, display only, not a seamless topology guarantee",
+  "planar_polygon_area_ratio_min_max_for_display_qa": [
+    0.951636552852411,
+    1.0074701950385556
+  ],
+  "source_url": "https://raw.githubusercontent.com/ahsa29/kpu-osm-boundaries-2026/c4d208a03a71553a1082f960ebdaa88c1d8e9389/data/2026-10-10b/MapNational.geojson",
+  "license": "ODbL 1.0; © OpenStreetMap contributors"
+}

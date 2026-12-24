@@ -1,0 +1,6 @@
+source,official_url,retrieval_date,sha256,validation
+Jadesta public national map HTML,https://jadesta.kemenpar.go.id/Sebaran,2026-12-24,cfb80e533d582c2120bce7b56a2c4e8acedcf5edb28f817b1bbb1ae5e9c5e410,"2026 snapshot; displayed header count 6,398"
+"Jadesta map data, provincial totals",https://jadesta.kemenpar.go.id/getdata/sebaran?idprov=0&idkota=0&filter=&inq=,2026-12-24,da8d31292920667930a7334179362417029c5dd0bf0394bacb373e285d61613f,"38 rows, 6,342 allocated; discrepancy 56 vs header"
+BPS Podes 2026,https://www.bps.go.id/assets/publication/2026/12/04/f1ec8ff9c011f438d7ca2942/statistik-potensi-desa-indonesia-2026.html,2026-12-24,8339a34481f321534e7c10ba982fb7e121e88c6363bff0c9fb7f347398d47a0c,184 PDF pages; 11 tables reconciled; 46 units not enumerated
+Kemendesa 2025 decree legal annex,https://jdih.kemendesa.go.id/web/regulations/read/status-kemajuan-dan-kemandirian-desa-tahun-2025-343-2025,2026-12-24,64d3baf73336edaed8585c49bc34849ddd2482500cc7943da32772116cf330b0,"3453 pages; 75,261 valid + 4 no criteria; Riau recap row inconsistency; detailed scores reconcile national"
+Boundary reference OSM,https://www.openstreetmap.org/copyright,2026-12-24,9dd43439b284186c91a2443c9fb9e5eabb885f75597f1ab83221f43a7ef88de7,OSM ODbL; snapshot 9–10 Oct 2026; source README included; indicative geometry
