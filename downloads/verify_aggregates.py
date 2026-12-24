@@ -1,4 +1,4 @@
-"""Verify derived aggregate arithmetic and empirical median classifications.
+"""Verify derived aggregate arithmetic and empirical median-relative recorded profiles.
 Run from ZIP root: python3 verify_aggregates.py; no dependencies required.
 """
 import csv, statistics, math
@@ -22,10 +22,10 @@ for r in rows:
 defined=[r for r in rows if r['sid_updated_share']]
 m=statistics.median(float(r['mature_share']) for r in defined);s=statistics.median(float(r['sid_updated_share']) for r in defined)
 for r in rows:
- if not r['sid_updated_share']: q='not_applicable_no_desa'
- elif float(r['mature_share'])<m and float(r['sid_updated_share'])<s:q='dual_need'
- elif float(r['mature_share'])<m:q='tourism_capacity'
- elif float(r['sid_updated_share'])<s:q='digital_governance'
- else:q='potential_peer_learning'
- assert r['policy_quadrant']==q
-print('PASS: 38 provinces; 6342 allocated, 370 mature; 37 applicable; all indicator arithmetic and empirical categories checked.')
+ if not r['sid_updated_share']: q='N/A'
+ elif float(r['mature_share'])<m and float(r['sid_updated_share'])<s:q='A'
+ elif float(r['mature_share'])<m:q='B'
+ elif float(r['sid_updated_share'])<s:q='C'
+ else:q='D'
+ assert r['indicator_profile']==q
+print('PASS: 38 provinces; 6342 allocated, 370 mature; 37 applicable; all indicator arithmetic and empirical profiles checked.')

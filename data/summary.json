@@ -1,5 +1,5 @@
 {
-  "title": "Tourism Village Maturity and Digital Governance Gaps Across Indonesian Provinces",
+  "title": "Tourism Village Maturity and Digital Governance Patterns Across Indonesian Provinces",
   "scope": "2026 Jadesta and Podes, 2025 Indeks Desa",
   "access_date": "2026-12-24",
   "summary": {
@@ -21,12 +21,12 @@
     "podes_internet_observed": 84202,
     "mature_median_37": 0.03888888888888889,
     "sid_median_37": 0.6993318485523385,
-    "quadrant_counts": {
-      "potential_peer_learning": 13,
-      "dual_need": 12,
-      "tourism_capacity": 6,
-      "digital_governance": 6,
-      "not_applicable_no_desa": 1
+    "profile_counts": {
+      "A": 12,
+      "B": 6,
+      "C": 6,
+      "D": 13,
+      "N/A": 1
     }
   },
   "provinces": [
@@ -57,10 +57,10 @@
       "leading_product_share": 0.0873771498771498,
       "lodging_availability_share": 0.050522113022113,
       "registry_per_100_admin_units": 2.0884520884520885,
-      "policy_quadrant": "tourism_capacity",
       "id2025_valid": 6497.0,
       "id2025_mature_count": 2605.0,
-      "id2025_mature_share": 0.40095428659381255
+      "id2025_mature_share": 0.40095428659381255,
+      "indicator_profile": "B"
     },
     {
       "province_code": "12",
@@ -89,10 +89,10 @@
       "leading_product_share": 0.1769998364141992,
       "lodging_availability_share": 0.0960248650417143,
       "registry_per_100_admin_units": 4.90757402257484,
-      "policy_quadrant": "dual_need",
       "id2025_valid": 5417.0,
       "id2025_mature_count": 1660.0,
-      "id2025_mature_share": 0.3064426804504338
+      "id2025_mature_share": 0.3064426804504338,
+      "indicator_profile": "A"
     },
     {
       "province_code": "13",
@@ -121,10 +121,10 @@
       "leading_product_share": 0.423195084485407,
       "lodging_availability_share": 0.3233486943164362,
       "registry_per_100_admin_units": 43.394777265745006,
-      "policy_quadrant": "tourism_capacity",
       "id2025_valid": 1035.0,
       "id2025_mature_count": 847.0,
-      "id2025_mature_share": 0.8183574879227054
+      "id2025_mature_share": 0.8183574879227054,
+      "indicator_profile": "B"
     },
     {
       "province_code": "14",
@@ -153,10 +153,10 @@
       "leading_product_share": 0.2780748663101604,
       "lodging_availability_share": 0.127807486631016,
       "registry_per_100_admin_units": 6.363636363636363,
-      "policy_quadrant": "potential_peer_learning",
       "id2025_valid": 1591.0,
       "id2025_mature_count": 1230.0,
-      "id2025_mature_share": 0.7730986800754243
+      "id2025_mature_share": 0.7730986800754243,
+      "indicator_profile": "D"
     },
     {
       "province_code": "15",
@@ -185,10 +185,10 @@
       "leading_product_share": 0.2540983606557377,
       "lodging_availability_share": 0.0907944514501891,
       "registry_per_100_admin_units": 5.548549810844893,
-      "policy_quadrant": "dual_need",
       "id2025_valid": 1414.0,
       "id2025_mature_count": 953.0,
-      "id2025_mature_share": 0.673974540311174
+      "id2025_mature_share": 0.673974540311174,
+      "indicator_profile": "A"
     },
     {
       "province_code": "16",
@@ -217,10 +217,10 @@
       "leading_product_share": 0.2283800243605359,
       "lodging_availability_share": 0.0712545676004872,
       "registry_per_100_admin_units": 3.5322777101096223,
-      "policy_quadrant": "dual_need",
       "id2025_valid": 2855.0,
       "id2025_mature_count": 1387.0,
-      "id2025_mature_share": 0.48581436077057794
+      "id2025_mature_share": 0.48581436077057794,
+      "indicator_profile": "A"
     },
     {
       "province_code": "17",
@@ -249,10 +249,10 @@
       "leading_product_share": 0.1500330469266358,
       "lodging_availability_share": 0.0621282220753469,
       "registry_per_100_admin_units": 5.948446794448117,
-      "policy_quadrant": "digital_governance",
       "id2025_valid": 1341.0,
       "id2025_mature_count": 764.0,
-      "id2025_mature_share": 0.56972408650261
+      "id2025_mature_share": 0.56972408650261,
+      "indicator_profile": "C"
     },
     {
       "province_code": "18",
@@ -281,10 +281,10 @@
       "leading_product_share": 0.2901281085154484,
       "lodging_availability_share": 0.0945742275810097,
       "registry_per_100_admin_units": 5.614167294649586,
-      "policy_quadrant": "potential_peer_learning",
       "id2025_valid": 2446.0,
       "id2025_mature_count": 1747.0,
-      "id2025_mature_share": 0.714227309893704
+      "id2025_mature_share": 0.714227309893704,
+      "indicator_profile": "D"
     },
     {
       "province_code": "19",
@@ -313,10 +313,10 @@
       "leading_product_share": 0.6513994910941476,
       "lodging_availability_share": 0.2188295165394402,
       "registry_per_100_admin_units": 25.19083969465649,
-      "policy_quadrant": "potential_peer_learning",
       "id2025_valid": 309.0,
       "id2025_mature_count": 299.0,
-      "id2025_mature_share": 0.9676375404530745
+      "id2025_mature_share": 0.9676375404530745,
+      "indicator_profile": "D"
     },
     {
       "province_code": "21",
@@ -345,10 +345,10 @@
       "leading_product_share": 0.5785714285714286,
       "lodging_availability_share": 0.2523809523809524,
       "registry_per_100_admin_units": 9.047619047619047,
-      "policy_quadrant": "potential_peer_learning",
       "id2025_valid": 275.0,
       "id2025_mature_count": 177.0,
-      "id2025_mature_share": 0.6436363636363637
+      "id2025_mature_share": 0.6436363636363637,
+      "indicator_profile": "D"
     },
     {
       "province_code": "31",
@@ -377,10 +377,10 @@
       "leading_product_share": 0.348314606741573,
       "lodging_availability_share": 0.6367041198501873,
       "registry_per_100_admin_units": 13.48314606741573,
-      "policy_quadrant": "not_applicable_no_desa",
       "id2025_valid": null,
       "id2025_mature_count": null,
-      "id2025_mature_share": null
+      "id2025_mature_share": null,
+      "indicator_profile": "N/A"
     },
     {
       "province_code": "32",
@@ -409,10 +409,10 @@
       "leading_product_share": 0.628840020144368,
       "lodging_availability_share": 0.1487325835151922,
       "registry_per_100_admin_units": 7.755581668625147,
-      "policy_quadrant": "potential_peer_learning",
       "id2025_valid": 5311.0,
       "id2025_mature_count": 4963.0,
-      "id2025_mature_share": 0.9344756166446997
+      "id2025_mature_share": 0.9344756166446997,
+      "indicator_profile": "D"
     },
     {
       "province_code": "33",
@@ -441,10 +441,10 @@
       "leading_product_share": 0.5224804390984468,
       "lodging_availability_share": 0.1003153100548873,
       "registry_per_100_admin_units": 7.076959009692865,
-      "policy_quadrant": "potential_peer_learning",
       "id2025_valid": 7810.0,
       "id2025_mature_count": 6129.0,
-      "id2025_mature_share": 0.7847631241997439
+      "id2025_mature_share": 0.7847631241997439,
+      "indicator_profile": "D"
     },
     {
       "province_code": "34",
@@ -473,10 +473,10 @@
       "leading_product_share": 0.7602739726027398,
       "lodging_availability_share": 0.591324200913242,
       "registry_per_100_admin_units": 50.22831050228311,
-      "policy_quadrant": "potential_peer_learning",
       "id2025_valid": 392.0,
       "id2025_mature_count": 392.0,
-      "id2025_mature_share": 1.0
+      "id2025_mature_share": 1.0,
+      "indicator_profile": "D"
     },
     {
       "province_code": "35",
@@ -505,10 +505,10 @@
       "leading_product_share": 0.6003060984224158,
       "lodging_availability_share": 0.0999529079350129,
       "registry_per_100_admin_units": 7.770190722863197,
-      "policy_quadrant": "potential_peer_learning",
       "id2025_valid": 7721.0,
       "id2025_mature_count": 7155.0,
-      "id2025_mature_share": 0.9266934334930709
+      "id2025_mature_share": 0.9266934334930709,
+      "indicator_profile": "D"
     },
     {
       "province_code": "36",
@@ -537,10 +537,10 @@
       "leading_product_share": 0.2996134020618556,
       "lodging_availability_share": 0.0960051546391752,
       "registry_per_100_admin_units": 5.670103092783505,
-      "policy_quadrant": "tourism_capacity",
       "id2025_valid": 1238.0,
       "id2025_mature_count": 569.0,
-      "id2025_mature_share": 0.4596122778675283
+      "id2025_mature_share": 0.4596122778675283,
+      "indicator_profile": "B"
     },
     {
       "province_code": "51",
@@ -569,10 +569,10 @@
       "leading_product_share": 0.5292479108635098,
       "lodging_availability_share": 0.6142061281337048,
       "registry_per_100_admin_units": 24.094707520891365,
-      "policy_quadrant": "potential_peer_learning",
       "id2025_valid": 636.0,
       "id2025_mature_count": 618.0,
-      "id2025_mature_share": 0.9716981132075472
+      "id2025_mature_share": 0.9716981132075472,
+      "indicator_profile": "D"
     },
     {
       "province_code": "52",
@@ -601,10 +601,10 @@
       "leading_product_share": 0.5398305084745763,
       "lodging_availability_share": 0.1779661016949152,
       "registry_per_100_admin_units": 23.559322033898304,
-      "policy_quadrant": "potential_peer_learning",
       "id2025_valid": 1021.0,
       "id2025_mature_count": 903.0,
-      "id2025_mature_share": 0.8844270323212536
+      "id2025_mature_share": 0.8844270323212536,
+      "indicator_profile": "D"
     },
     {
       "province_code": "53",
@@ -633,10 +633,10 @@
       "leading_product_share": 0.2447710570944036,
       "lodging_availability_share": 0.0749010740531373,
       "registry_per_100_admin_units": 5.059355568117581,
-      "policy_quadrant": "dual_need",
       "id2025_valid": 3137.0,
       "id2025_mature_count": 652.0,
-      "id2025_mature_share": 0.2078418871533312
+      "id2025_mature_share": 0.2078418871533312,
+      "indicator_profile": "A"
     },
     {
       "province_code": "61",
@@ -665,10 +665,10 @@
       "leading_product_share": 0.1988873435326842,
       "lodging_availability_share": 0.1228558182661103,
       "registry_per_100_admin_units": 4.450625869262865,
-      "policy_quadrant": "digital_governance",
       "id2025_valid": 2046.0,
       "id2025_mature_count": 1574.0,
-      "id2025_mature_share": 0.7693059628543499
+      "id2025_mature_share": 0.7693059628543499,
+      "indicator_profile": "C"
     },
     {
       "province_code": "62",
@@ -697,10 +697,10 @@
       "leading_product_share": 0.2320862396956246,
       "lodging_availability_share": 0.1192136968928345,
       "registry_per_100_admin_units": 4.7558655675332915,
-      "policy_quadrant": "digital_governance",
       "id2025_valid": 1432.0,
       "id2025_mature_count": 757.0,
-      "id2025_mature_share": 0.5286312849162011
+      "id2025_mature_share": 0.5286312849162011,
+      "indicator_profile": "C"
     },
     {
       "province_code": "63",
@@ -729,10 +729,10 @@
       "leading_product_share": 0.436228287841191,
       "lodging_availability_share": 0.0764267990074441,
       "registry_per_100_admin_units": 2.729528535980149,
-      "policy_quadrant": "potential_peer_learning",
       "id2025_valid": 1871.0,
       "id2025_mature_count": 1718.0,
-      "id2025_mature_share": 0.9182255478353821
+      "id2025_mature_share": 0.9182255478353821,
+      "indicator_profile": "D"
     },
     {
       "province_code": "64",
@@ -761,10 +761,10 @@
       "leading_product_share": 0.4688090737240075,
       "lodging_availability_share": 0.3005671077504726,
       "registry_per_100_admin_units": 13.421550094517958,
-      "policy_quadrant": "tourism_capacity",
       "id2025_valid": 841.0,
       "id2025_mature_count": 604.0,
-      "id2025_mature_share": 0.718192627824019
+      "id2025_mature_share": 0.718192627824019,
+      "indicator_profile": "B"
     },
     {
       "province_code": "65",
@@ -793,10 +793,10 @@
       "leading_product_share": 0.4276859504132231,
       "lodging_availability_share": 0.1590909090909091,
       "registry_per_100_admin_units": 8.47107438016529,
-      "policy_quadrant": "tourism_capacity",
       "id2025_valid": 447.0,
       "id2025_mature_count": 159.0,
-      "id2025_mature_share": 0.35570469798657717
+      "id2025_mature_share": 0.35570469798657717,
+      "indicator_profile": "B"
     },
     {
       "province_code": "71",
@@ -825,10 +825,10 @@
       "leading_product_share": 0.2606093579978237,
       "lodging_availability_share": 0.1131664853101196,
       "registry_per_100_admin_units": 6.90968443960827,
-      "policy_quadrant": "potential_peer_learning",
       "id2025_valid": 1507.0,
       "id2025_mature_count": 1251.0,
-      "id2025_mature_share": 0.8301260783012607
+      "id2025_mature_share": 0.8301260783012607,
+      "indicator_profile": "D"
     },
     {
       "province_code": "72",
@@ -857,10 +857,10 @@
       "leading_product_share": 0.2453016815034619,
       "lodging_availability_share": 0.1765578635014836,
       "registry_per_100_admin_units": 6.824925816023739,
-      "policy_quadrant": "tourism_capacity",
       "id2025_valid": 1842.0,
       "id2025_mature_count": 1208.0,
-      "id2025_mature_share": 0.6558089033659066
+      "id2025_mature_share": 0.6558089033659066,
+      "indicator_profile": "B"
     },
     {
       "province_code": "73",
@@ -889,10 +889,10 @@
       "leading_product_share": 0.3748366013071895,
       "lodging_availability_share": 0.1379084967320261,
       "registry_per_100_admin_units": 17.647058823529413,
-      "policy_quadrant": "potential_peer_learning",
       "id2025_valid": 2266.0,
       "id2025_mature_count": 1628.0,
-      "id2025_mature_share": 0.7184466019417476
+      "id2025_mature_share": 0.7184466019417476,
+      "indicator_profile": "D"
     },
     {
       "province_code": "74",
@@ -921,10 +921,10 @@
       "leading_product_share": 0.237117903930131,
       "lodging_availability_share": 0.1039301310043668,
       "registry_per_100_admin_units": 10.480349344978166,
-      "policy_quadrant": "digital_governance",
       "id2025_valid": 1908.0,
       "id2025_mature_count": 704.0,
-      "id2025_mature_share": 0.3689727463312369
+      "id2025_mature_share": 0.3689727463312369,
+      "indicator_profile": "C"
     },
     {
       "province_code": "75",
@@ -953,10 +953,10 @@
       "leading_product_share": 0.2363387978142076,
       "lodging_availability_share": 0.1530054644808743,
       "registry_per_100_admin_units": 5.601092896174864,
-      "policy_quadrant": "digital_governance",
       "id2025_valid": 657.0,
       "id2025_mature_count": 527.0,
-      "id2025_mature_share": 0.802130898021309
+      "id2025_mature_share": 0.802130898021309,
+      "indicator_profile": "C"
     },
     {
       "province_code": "76",
@@ -985,10 +985,10 @@
       "leading_product_share": 0.4907692307692308,
       "lodging_availability_share": 0.1,
       "registry_per_100_admin_units": 13.692307692307692,
-      "policy_quadrant": "dual_need",
       "id2025_valid": 575.0,
       "id2025_mature_count": 182.0,
-      "id2025_mature_share": 0.3165217391304348
+      "id2025_mature_share": 0.3165217391304348,
+      "indicator_profile": "A"
     },
     {
       "province_code": "81",
@@ -1017,10 +1017,10 @@
       "leading_product_share": 0.3915470494417863,
       "lodging_availability_share": 0.1228070175438596,
       "registry_per_100_admin_units": 10.84529505582137,
-      "policy_quadrant": "dual_need",
       "id2025_valid": 1200.0,
       "id2025_mature_count": 416.0,
-      "id2025_mature_share": 0.3466666666666667
+      "id2025_mature_share": 0.3466666666666667,
+      "indicator_profile": "A"
     },
     {
       "province_code": "82",
@@ -1049,10 +1049,10 @@
       "leading_product_share": 0.1980115990057995,
       "lodging_availability_share": 0.1333885666942833,
       "registry_per_100_admin_units": 3.728251864125932,
-      "policy_quadrant": "dual_need",
       "id2025_valid": 1067.0,
       "id2025_mature_count": 167.0,
-      "id2025_mature_share": 0.15651358950328023
+      "id2025_mature_share": 0.15651358950328023,
+      "indicator_profile": "A"
     },
     {
       "province_code": "91",
@@ -1081,10 +1081,10 @@
       "leading_product_share": 0.0742268041237113,
       "lodging_availability_share": 0.0525773195876288,
       "registry_per_100_admin_units": 3.608247422680413,
-      "policy_quadrant": "digital_governance",
       "id2025_valid": 803.0,
       "id2025_mature_count": 37.0,
-      "id2025_mature_share": 0.0460772104607721
+      "id2025_mature_share": 0.0460772104607721,
+      "indicator_profile": "C"
     },
     {
       "province_code": "92",
@@ -1113,10 +1113,10 @@
       "leading_product_share": 0.0948103792415169,
       "lodging_availability_share": 0.0628742514970059,
       "registry_per_100_admin_units": 8.066083576287658,
-      "policy_quadrant": "dual_need",
       "id2025_valid": 948.0,
       "id2025_mature_count": 50.0,
-      "id2025_mature_share": 0.052742616033755275
+      "id2025_mature_share": 0.052742616033755275,
+      "indicator_profile": "A"
     },
     {
       "province_code": "93",
@@ -1145,10 +1145,10 @@
       "leading_product_share": 0.0463768115942029,
       "lodging_availability_share": 0.0579710144927536,
       "registry_per_100_admin_units": 0.2898550724637681,
-      "policy_quadrant": "dual_need",
       "id2025_valid": 677.0,
       "id2025_mature_count": 17.0,
-      "id2025_mature_share": 0.025110782865583457
+      "id2025_mature_share": 0.025110782865583457,
+      "indicator_profile": "A"
     },
     {
       "province_code": "94",
@@ -1177,10 +1177,10 @@
       "leading_product_share": 0.0445752733389402,
       "lodging_availability_share": 0.0285954583683767,
       "registry_per_100_admin_units": 0.0827814569536423,
-      "policy_quadrant": "dual_need",
       "id2025_valid": 1172.0,
       "id2025_mature_count": 20.0,
-      "id2025_mature_share": 0.017064846416382253
+      "id2025_mature_share": 0.017064846416382253,
+      "indicator_profile": "A"
     },
     {
       "province_code": "95",
@@ -1209,10 +1209,10 @@
       "leading_product_share": 0.0053151100987091,
       "lodging_availability_share": 0.0045558086560364,
       "registry_per_100_admin_units": 0.4555808656036446,
-      "policy_quadrant": "dual_need",
       "id2025_valid": 2617.0,
       "id2025_mature_count": 2.0,
-      "id2025_mature_share": 0.0007642338555598013
+      "id2025_mature_share": 0.0007642338555598013,
+      "indicator_profile": "A"
     },
     {
       "province_code": "96",
@@ -1241,10 +1241,10 @@
       "leading_product_share": 0.1099116781157998,
       "lodging_availability_share": 0.085377821393523,
       "registry_per_100_admin_units": 4.121687929342492,
-      "policy_quadrant": "dual_need",
       "id2025_valid": 939.0,
       "id2025_mature_count": 11.0,
-      "id2025_mature_share": 0.011714589989350373
+      "id2025_mature_share": 0.011714589989350373,
+      "indicator_profile": "A"
     }
   ],
   "crosswalk": [

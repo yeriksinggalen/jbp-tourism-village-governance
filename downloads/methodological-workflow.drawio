@@ -29,7 +29,7 @@
         <mxCell id="9" value="&lt;b&gt;Spatial diagnostics&lt;/b&gt;&lt;br&gt;Provincial QGIS maps; alternative k-nearest-neighbour Moran’s I" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;strokeWidth=1.5;fillColor=#F0F3F6;strokeColor=#56747D;fontColor=#203B41;fontFamily=Arial;fontSize=17;spacing=8;align=center;verticalAlign=middle;" vertex="1" parent="1">
           <mxGeometry x="660" y="468" width="280" height="105" as="geometry" />
         </mxCell>
-        <mxCell id="10" value="&lt;b&gt;Illustrative policy matrix&lt;/b&gt;&lt;br&gt;Median-based maturity versus updated information system; four profiles and local validation" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;strokeWidth=1.5;fillColor=#F9ECD5;strokeColor=#A97624;fontColor=#203B41;fontFamily=Arial;fontSize=17;spacing=8;align=center;verticalAlign=middle;" vertex="1" parent="1">
+        <mxCell id="10" value="&lt;b&gt;Comparative median profiles (A–D)&lt;/b&gt;&lt;br&gt;Relative recorded indicators; local validation" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;strokeWidth=1.5;fillColor=#F9ECD5;strokeColor=#A97624;fontColor=#203B41;fontFamily=Arial;fontSize=17;spacing=8;align=center;verticalAlign=middle;" vertex="1" parent="1">
           <mxGeometry x="190" y="635" width="580" height="91" as="geometry" />
         </mxCell>
         <mxCell id="11" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#496871;fontFamily=Arial;fontSize=14;exitX=0.5;exitY=1;entryX=0.15;entryY=0;" edge="1" parent="1" source="2" target="5">
