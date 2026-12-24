@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" agent="draw.io Desktop" version="28.2.7" type="device">
+  <diagram id="jbp-method" name="Page-1">
+    <mxGraphModel dx="1080" dy="750" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1160" pageHeight="800" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="&lt;b&gt;Jadesta 2026&lt;/b&gt;&lt;br&gt;Registry classes and province/district totals" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;strokeWidth=1.5;fillColor=#E4F0EE;strokeColor=#38676E;fontColor=#203B41;fontFamily=Arial;fontSize=17;spacing=8;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="280" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="&lt;b&gt;Podes 2026&lt;/b&gt;&lt;br&gt;Administrative units, infrastructure, governance" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;strokeWidth=1.5;fillColor=#E4F0EE;strokeColor=#38676E;fontColor=#203B41;fontFamily=Arial;fontSize=17;spacing=8;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="340" y="20" width="280" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="&lt;b&gt;Indeks Desa 2025&lt;/b&gt;&lt;br&gt;Legal annex and detailed development statuses" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;strokeWidth=1.5;fillColor=#E4F0EE;strokeColor=#38676E;fontColor=#203B41;fontFamily=Arial;fontSize=17;spacing=8;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="660" y="20" width="280" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="&lt;b&gt;Source reconciliation&lt;/b&gt;&lt;br&gt;Check totals, denominators, duplicates and province-name aliases; retain documented discrepancies" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;strokeWidth=1.5;fillColor=#F4F6F5;strokeColor=#526B70;fontColor=#203B41;fontFamily=Arial;fontSize=17;spacing=8;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="20" y="180" width="920" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="6" value="&lt;b&gt;Integrated provincial dataset&lt;/b&gt;&lt;br&gt;38 province records; 37 applicable desa denominators; Jakarta N/A for desa metrics" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;strokeWidth=1.5;fillColor=#DCEEEA;strokeColor=#2A6D6B;fontColor=#203B41;fontFamily=Arial;fontSize=17;spacing=8;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="190" y="314" width="580" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="7" value="&lt;b&gt;Descriptive analysis&lt;/b&gt;&lt;br&gt;Registry maturity, registration intensity, governance distribution" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;strokeWidth=1.5;fillColor=#F0F3F6;strokeColor=#56747D;fontColor=#203B41;fontFamily=Arial;fontSize=17;spacing=8;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="20" y="468" width="280" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="8" value="&lt;b&gt;Association and sensitivity&lt;/b&gt;&lt;br&gt;Spearman and partial ranks; prior development and subset checks" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;strokeWidth=1.5;fillColor=#F0F3F6;strokeColor=#56747D;fontColor=#203B41;fontFamily=Arial;fontSize=17;spacing=8;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="340" y="468" width="280" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="9" value="&lt;b&gt;Spatial diagnostics&lt;/b&gt;&lt;br&gt;Provincial QGIS maps; alternative k-nearest-neighbour Moran’s I" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;strokeWidth=1.5;fillColor=#F0F3F6;strokeColor=#56747D;fontColor=#203B41;fontFamily=Arial;fontSize=17;spacing=8;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="660" y="468" width="280" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="10" value="&lt;b&gt;Illustrative policy matrix&lt;/b&gt;&lt;br&gt;Median-based maturity versus updated information system; four profiles and local validation" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;strokeWidth=1.5;fillColor=#F9ECD5;strokeColor=#A97624;fontColor=#203B41;fontFamily=Arial;fontSize=17;spacing=8;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="190" y="635" width="580" height="91" as="geometry" />
+        </mxCell>
+        <mxCell id="11" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#496871;fontFamily=Arial;fontSize=14;exitX=0.5;exitY=1;entryX=0.15;entryY=0;" edge="1" parent="1" source="2" target="5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="12" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#496871;fontFamily=Arial;fontSize=14;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="3" target="5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="13" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#496871;fontFamily=Arial;fontSize=14;exitX=0.5;exitY=1;entryX=0.85;entryY=0;" edge="1" parent="1" source="4" target="5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="14" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#496871;fontFamily=Arial;fontSize=14;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="5" target="6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="15" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#496871;fontFamily=Arial;fontSize=14;exitX=0.15;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="6" target="7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="16" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#496871;fontFamily=Arial;fontSize=14;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="6" target="8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="17" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#496871;fontFamily=Arial;fontSize=14;exitX=0.85;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="6" target="9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="18" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#496871;fontFamily=Arial;fontSize=14;exitX=0.5;exitY=1;entryX=0.15;entryY=0;" edge="1" parent="1" source="7" target="10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="19" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#496871;fontFamily=Arial;fontSize=14;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="8" target="10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="20" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#496871;fontFamily=Arial;fontSize=14;exitX=0.5;exitY=1;entryX=0.85;entryY=0;" edge="1" parent="1" source="9" target="10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
