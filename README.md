@@ -1,5 +1,6 @@
 # Indonesia Village Governance Atlas
 Research companion to **Tourism Village Maturity and Digital Governance Patterns Across Indonesian Provinces**.
+**Live research website:** [Indonesia Village Governance Atlas](https://yeriksinggalen.github.io/jbp-tourism-village-governance/)
 
 Serve with `python3 -m http.server 8000 --bind 127.0.0.1`. No API keys, paid service, tile provider or external scripts. Interactive SVG map (38 indicative province shapes) and author-derived aggregate tables, figures, association sensitivity and validation code.
 
